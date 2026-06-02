@@ -1,0 +1,31 @@
+model_name: bert-base-uncased
+hidden_dim: 768
+dropout: 0.1
+
+n_clients: 50
+M: 15
+n_rounds: 100
+local_epochs: 2
+batch_size: 16
+lr: 0.00002
+
+dirichlet_alpha: 0.5
+min_samples_per_client: 50
+
+beta: 0.6
+lambda: 1.0
+gamma: 0.5
+
+mc_dropout_T: 20
+dropout_rate: 0.1
+
+retrieval_K: 5
+
+centralised_epochs: 10
+
+seeds: [42, 123, 456, 789, 1024]
+
+max_seq_length: 128
+
+results_dir: results/
+checkpoints_dir: checkpoints/
